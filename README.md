@@ -5,7 +5,8 @@ Docker image for a Soldier of Fortune II: Double Helix multiplayer server. It ru
 Mount your game folder read-only at `/gamedata` (it needs `SoF2MP.exe`, its DLLs and `base/` with the pk3s). `/sof2` is the home path (configs, logs) and holds the Wine prefix.
 
 - Runs as an unprivileged user and needs no capabilities.
-- `base/server.cfg` is created only if missing: Infiltration with an 8-map rotation, PunkBuster off.
+- `base/server.cfg` is created only if missing: Infiltration with a 10-map rotation, PunkBuster off.
+- Maps only support some game types (each map's `.arena` file lists them). CTF maps: mp_air1, mp_col1, mp_col2, mp_hk2, mp_jor1, mp_kam2-5, mp_pra2, mp_shop2. Infiltration maps: mp_air1, mp_col1, mp_col2, mp_finca, mp_hk1, mp_hk2, mp_hos2, mp_jor1, mp_kam3-5, mp_pra2, mp_raven, mp_shop, mp_shop2.
 - GitHub Actions builds `ghcr.io/danpowell88/sof2-server:latest` on every push and weekly.
 
 ```sh
